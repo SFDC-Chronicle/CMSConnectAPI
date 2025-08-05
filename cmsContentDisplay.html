@@ -1,0 +1,11 @@
+<template>
+    <template if:true={cmsContentList} for:each={cmsContentList} for:item="contentItem">
+        <lightning-card key={contentItem.contentKey} variant="Narrow" title="File" icon-name="standard:account">
+            <img src={contentItem.contentURL} />
+            <p class="slds-p-horizontal_small">
+                {contentItem.contentKey}
+            </p>
+            <p slot="footer">Card Footer</p>
+        </lightning-card>
+    </template>       
+</template>

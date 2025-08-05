@@ -1,0 +1,17 @@
+Execute below in Workbench REST Explorer:
+To get all channel
+/services/data/v61.0/connect/cms/delivery/channels
+
+To get content of one channel:
+/services/data/v61.0/connect/cms/delivery/channels/0apak000002cujBAAQ/contents
+
+JSON format in browser using unautheticated URL received above script (using get content of one channel): 
+Append the domain URL brfore unautheticated URL
+https://prayoga-dev-ed.develop.my.salesforce.com/cms/delivery/v61.0/0apak000002cujBAAQ/contents/20Yak000003KuHFEA0?oid=00Dak000006n3yzEAA&language=en_US
+
+Image in browser: 
+Click on the URL present in JSON. If that do not work change the domain URL to lightning.force.com
+https://prayoga-dev-ed.develop.lightning.force.com/_scs/cms/00Dak000006n3yz/0apak000002cujB/c22e683ed4607c92c1c92e2485d7a811/EINSTEIN.jpg
+
+Connect API Help Documents provided by Salesforce:
+https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_ConnectAPI_ManagedContent_static_methods.htm#apex_ConnectAPI_ManagedContent_getAllContent_1
